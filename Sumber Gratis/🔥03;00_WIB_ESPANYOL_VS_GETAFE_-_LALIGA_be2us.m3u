@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LALIGA" group-title="LIVE EVENT HARI INI" tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg", 🔥03;00 WIB |ESPANYOL VS GETAFE - LALIGA| be2us
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://iptpjp.my.id
+https://kokotv.my.id/Videointro2.php?type=live.m3u8?type=live.m3u8
